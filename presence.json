@@ -1,0 +1,36 @@
+{
+ "_note": "presence.py reads this every sample (30 s): edits apply without a restart. Process patterns are exe names with * wildcards; title patterns are plain text found anywhere in the window title; both ignore case. README.md, section presence, lists every key. Touch log/voice/no-nudge to turn nudges off.",
+ "hours": ["10:00", "22:00"],
+ "sample_s": 30,
+ "streak_min": 45,
+ "quiet_after_contact_min": 20,
+ "max_per_day": 2,
+ "gap_min": 90,
+ "other_break_min": 15,
+ "away_idle_min": 10,
+ "speak": true,
+ "browsers": ["chrome.exe", "msedge.exe", "Arc.exe", "firefox.exe", "brave.exe", "opera.exe"],
+ "read_page_title": ["Arc.exe"],
+ "classes": {
+  "work": {
+   "process": ["claude.exe", "Code.exe", "Cursor.exe", "WindowsTerminal.exe", "OpenConsole.exe", "powershell.exe",
+               "pwsh.exe", "cmd.exe", "mintty.exe", "texstudio.exe"],
+   "title": ["Claude Code", "Visual Studio Code", "Canvas", "Instructure", "Overleaf", "GitHub", "Supabase",
+             "Google Docs", "Google Sheets", "arXiv"]
+  },
+  "games": {
+   "process": ["VALORANT-Win64-Shipping.exe", "Marathon.exe", "Discovery.exe", "FortniteClient-Win64-Shipping.exe",
+               "*-Win64-Shipping.exe", "steam.exe", "steamwebhelper.exe", "RiotClientServices.exe", "RiotClientUx.exe",
+               "EpicGamesLauncher.exe"],
+   "title": ["VALORANT", "THE FINALS", "Fortnite"]
+  },
+  "media": {
+   "process": ["AppleMusic.exe", "Spotify.exe", "vlc.exe"],
+   "title": ["YouTube", "Twitch", "Netflix", "Crunchyroll", "Hulu", "Disney+", "Prime Video", "Reddit", "TikTok",
+             "Instagram", " / X", "Twitter"]
+  }
+ },
+ "call_apps": ["Discord.exe", "Zoom.exe", "ms-teams.exe", "Teams.exe", "MSTeams_*", "slack.exe", "Webex*.exe"],
+ "call_titles": ["Zoom Meeting", "Meet - ", "| Microsoft Teams", "Huddle"],
+ "next": []
+}

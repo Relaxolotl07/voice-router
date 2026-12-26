@@ -1,0 +1,22 @@
+# Flux keyterm prompting: words it should not mishear. One per line; plain terms only. Edit freely.
+steering
+steering vector
+residual stream
+probe
+Qwen
+rollback
+resampling
+ELBO
+activation
+SAE
+logit
+Opus
+Haiku
+Sonnet
+Fable
+Claude
+router
+route.py
+sweep
+Deepgram
+Kokoro
